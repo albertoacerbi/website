@@ -37,7 +37,7 @@ sections:
       subtitle: ''
       text: |-
 
-        <p style="font-size:17px"><b>14 December 2026:</b> Talk at the <a href="https://www.uni-potsdam.de/en/digital-humanities/initiatives/code-culture-lecture-series">Code & Culture Lecture Series</a>.</p>
+        <p style="font-size:17px"><b>14 December 2026:</b> Talk at the <a href="https://www.uni-potsdam.de/en/digital-humanities/initiatives/code-culture-lecture-series">Code & Culture Lecture Series</a>, Network Digital Humanities, Universität Potsdam.</p>
 
         <p style="font-size:17px"><b>20 November 2026:</b> Interview on <a href="https://www.radio24.ilsole24ore.com/programmi/24mattino-le-interviste/puntata/trasmissione-20-novembre-2026-081000-2312972124550522">Radio 24</a> on the release of GTA VI.</p>
 
@@ -47,7 +47,7 @@ sections:
 
         <p style="font-size:17px"><b>14 October 2026:</b> Talk at <a href="https://www.ufficiostampa.provincia.tn.it/Comunicati/Nella-Biblioteca-della-Provincia-un-ciclo-di-incontri-su-come-cambia-il-sapere-nell-era-di-algoritmi-e-AI">Futuro : conoscenza. Il sapere nell'era degli algoritmi</a> at the Biblioteca della Provincia di Trento (Italy).</p>
     
-        <p style="font-size:17px"><b>2 October 2026:</b> Talk at the Premio Moebius in Lugano (Switzerland) on <a href="https://www.moebiuslugano.ch/Tecnopanico-Media-Digitali-tra-ragionevoli-cautele-e-paure-ingiustificate-4ce60100">Tecnopanico. Media Digitali, tra ragionevoli cautele e paure ingiustificate - Credulità, sfiducia e allarmismo alla prova dei dati</a></p>
+        <p style="font-size:17px"><b>2 October 2026:</b> Talk at the Premio Moebius in Lugano (Switzerland) on <a href="https://www.moebiuslugano.ch/Tecnopanico-Media-Digitali-tra-ragionevoli-cautele-e-paure-ingiustificate-4ce60100">Tecnopanico. Media Digitali, tra ragionevoli cautele e paure ingiustificate - Credulità, sfiducia e allarmismo alla prova dei dati</a>.</p>
 
     design:
       columns: '1'
